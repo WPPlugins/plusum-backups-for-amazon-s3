@@ -1,0 +1,1724 @@
+# Copyright (C) 2026 Plusum
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plusum Backups for Amazon S3 2.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pz-s3-backup\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06T11:33:19+09:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: plusum-backups-for-amazon-s3\n"
+
+#. Plugin Name of the plugin
+msgid "Plusum Backups for Amazon S3"
+msgstr ""
+
+#. Description of the plugin
+msgid "Automatic WordPress backups to Amazon S3. Restore your site from the admin screen, or move it to another server or domain. Useful for recovering from failures and for setting up test sites."
+msgstr ""
+
+#. Author of the plugin
+msgid "Plusum"
+msgstr ""
+
+#: includes/class-admin.php:83
+msgctxt "backup stage"
+msgid "Database"
+msgstr ""
+
+#: includes/class-admin.php:84
+msgctxt "backup stage"
+msgid "Files"
+msgstr ""
+
+#: includes/class-admin.php:85
+#: includes/class-admin.php:86
+#: includes/class-admin.php:87
+msgctxt "backup stage"
+msgid "Finishing"
+msgstr ""
+
+#: includes/class-admin.php:88
+msgctxt "restore stage"
+msgid "Downloading from S3"
+msgstr ""
+
+#: includes/class-admin.php:89
+msgctxt "restore stage"
+msgid "Extracting the files"
+msgstr ""
+
+#: includes/class-admin.php:90
+msgctxt "restore stage"
+msgid "Preparing the move"
+msgstr ""
+
+#: includes/class-admin.php:91
+msgctxt "restore stage"
+msgid "Saving the current database (for undo)"
+msgstr ""
+
+#: includes/class-admin.php:92
+msgctxt "restore stage"
+msgid "Loading the database (the site keeps running)"
+msgstr ""
+
+#: includes/class-admin.php:93
+msgctxt "restore stage"
+msgid "Replacing URLs and paths"
+msgstr ""
+
+#: includes/class-admin.php:94
+#: includes/class-admin.php:95
+#: includes/class-admin.php:96
+msgctxt "restore stage"
+msgid "Switching"
+msgstr ""
+
+#. translators: 1: current stage, 2: number of steps
+#: includes/class-admin.php:101
+msgid "Stage: %1$s / Steps: %2$d"
+msgstr ""
+
+#. translators: 1: current stage such as Files, 2: size sent so far, 3: number of steps
+#: includes/class-admin.php:104
+msgid "Stage: %1$s / Sent: %2$s / Steps: %3$d"
+msgstr ""
+
+#. translators: %s: backup ID
+#: includes/class-admin.php:124
+msgid "Backup in progress (%s)."
+msgstr ""
+
+#. translators: %s: backup ID
+#: includes/class-admin.php:127
+msgid "Migration in progress (moving the backup %s to this site)."
+msgstr ""
+
+#: includes/class-admin.php:129
+msgid "Undoing the restore is in progress."
+msgstr ""
+
+#. translators: %s: backup ID
+#: includes/class-admin.php:132
+msgid "Restore in progress (going back to the backup %s)."
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "While this screen is open, it is updated every few seconds and the work also moves forward from here. When it finishes, this screen is opened again with a notice at the top. You can close this screen; it continues in the background. When it finishes, you may need to log in again."
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "While this screen is open, it is updated every few seconds and the backup also moves forward from here. When it finishes, this screen is opened again with a notice at the top. You can close this screen; it continues in the background."
+msgstr ""
+
+#. translators: %d: minutes since the backup last moved forward
+#: includes/class-admin.php:151
+msgid "It has not moved forward for %d minutes. It may have stopped."
+msgstr ""
+
+#: includes/class-admin.php:156
+msgid "The progress could not be read. The login may have expired because the database was switched, or the connection was interrupted. Open this screen again to see the result."
+msgstr ""
+
+#: includes/class-admin.php:158
+msgid "Open again"
+msgstr ""
+
+#: includes/class-admin.php:163
+msgid "Stop"
+msgstr ""
+
+#: includes/class-admin.php:163
+msgid "Stop this backup"
+msgstr ""
+
+#: includes/class-admin.php:181
+msgid "Succeeded"
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "Succeeded (with warnings)"
+msgstr ""
+
+#: includes/class-admin.php:187
+msgid "Failed"
+msgstr ""
+
+#: includes/class-admin.php:190
+msgid "Incomplete (still running, or it stopped)"
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Stopped midway"
+msgstr ""
+
+#. translators: %d: minutes without progress
+#: includes/class-admin.php:198
+msgid "Seems to have stopped (no progress for %d minutes)"
+msgstr ""
+
+#: includes/class-admin.php:200
+msgid "In progress"
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "Undoing the restore failed."
+msgstr ""
+
+#: includes/class-admin.php:221
+msgid "The migration failed."
+msgstr ""
+
+#: includes/class-admin.php:221
+msgid "The restore failed."
+msgstr ""
+
+#: includes/class-admin.php:223
+msgid "See \"Last restore\" and \"Latest log\" below for details."
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "If something is wrong, you can go back to the state just before the restore with \"Undo the restore…\" below."
+msgstr ""
+
+#: includes/class-admin.php:228
+msgid "Undoing the restore has finished."
+msgstr ""
+
+#: includes/class-admin.php:229
+msgid "The site is back to the state just before the restore. Please check how the site looks."
+msgstr ""
+
+#: includes/class-admin.php:231
+msgid "The migration has finished."
+msgstr ""
+
+#: includes/class-admin.php:232
+#: includes/class-admin.php:240
+msgid "Please check how the site looks."
+msgstr ""
+
+#: includes/class-admin.php:235
+msgid "The restore has finished."
+msgstr ""
+
+#. translators: 1: date and time of the backup, 2: backup ID
+#: includes/class-admin.php:239
+msgid "The site is back to the state as of %1$s (backup %2$s). Please check how the site looks."
+msgstr ""
+
+#: includes/class-admin.php:246
+msgid "The backup failed."
+msgstr ""
+
+#. translators: %s: backup ID
+#: includes/class-admin.php:251
+msgid "The backup has finished with warnings (%s)."
+msgstr ""
+
+#. translators: %s: backup ID
+#: includes/class-admin.php:251
+msgid "The backup has finished (%s)."
+msgstr ""
+
+#. translators: %s: s3://bucket/prefix/id
+#: includes/class-admin.php:254
+msgid "Saved in %s."
+msgstr ""
+
+#: includes/class-admin.php:272
+#: includes/class-admin.php:334
+msgid "Not saved."
+msgstr ""
+
+#. translators: %s: permission scope of the current key
+#: includes/class-admin.php:284
+msgid "You chose to accept only secure keys, but the current key's permission scope is \"%s\". Backups keep running with the current key, so please replace it with a dedicated key."
+msgstr ""
+
+#: includes/class-admin.php:288
+msgid "The backup location was changed. Backups in the previous location no longer appear in the list on this screen (you can see them with \"Move from a backup in another location\")."
+msgstr ""
+
+#: includes/class-admin.php:290
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:292
+#: includes/class-admin.php:350
+msgid "Could not save."
+msgstr ""
+
+#: includes/class-admin.php:301
+msgid "Keys can only be saved from a page opened over https."
+msgstr ""
+
+#. translators: %s: ARN of the key owner
+#: includes/class-admin.php:315
+#: includes/class-admin.php:323
+msgid "Key owner: %s"
+msgstr ""
+
+#. translators: %s: ARN of the key owner
+#: includes/class-admin.php:315
+#: includes/class-admin.php:922
+msgid "(could not be confirmed)"
+msgstr ""
+
+#. translators: %s: permission scope of the key
+#: includes/class-admin.php:317
+#: includes/class-admin.php:925
+msgid "Permission scope: %s"
+msgstr ""
+
+#: includes/class-admin.php:318
+msgid "Listing, writing and reading all worked."
+msgstr ""
+
+#: includes/class-admin.php:320
+msgid "Key saved (in this site's settings file; it is not shown on screen)."
+msgstr ""
+
+#. translators: %s: ARN of the key owner
+#: includes/class-admin.php:323
+msgid "Key not saved."
+msgstr ""
+
+#: includes/class-admin.php:340
+msgid "Save the S3 location and key first."
+msgstr ""
+
+#. translators: %s: the saved schedule
+#: includes/class-admin.php:347
+msgid "Schedule saved: %s"
+msgstr ""
+
+#. translators: %s: the saved schedule
+#: includes/class-admin.php:347
+msgid "Could not apply the schedule."
+msgstr ""
+
+#: includes/class-admin.php:389
+#: includes/class-admin.php:563
+msgid "S3 Backup"
+msgstr ""
+
+#: includes/class-admin.php:417
+msgid "Could not start the backup."
+msgstr ""
+
+#: includes/class-admin.php:463
+msgid "Could not start."
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "You do not have permission."
+msgstr ""
+
+#: includes/class-admin.php:540
+msgid "This plugin"
+msgstr ""
+
+#: includes/class-admin.php:546
+msgctxt "list separator"
+msgid ", "
+msgstr ""
+
+#. translators: %s: a value shown in parentheses after a name or number
+#: includes/class-admin.php:553
+#: includes/class-check.php:174
+msgctxt "value in parentheses"
+msgid " (%s)"
+msgstr ""
+
+#: includes/class-admin.php:566
+msgid "The backup has started. You can follow its progress below."
+msgstr ""
+
+#: includes/class-admin.php:567
+msgid "It was stopped."
+msgstr ""
+
+#: includes/class-admin.php:568
+msgid "It is working on a step right now. Wait a few seconds and try again."
+msgstr ""
+
+#: includes/class-admin.php:569
+msgid "The database has already been switched, so it cannot be stopped now. It will finish in a moment."
+msgstr ""
+
+#: includes/class-admin.php:570
+msgid "The restore has started. You can follow its progress below. The site keeps running until the final switch. You may need to log in again when it finishes."
+msgstr ""
+
+#: includes/class-admin.php:571
+msgid "Undoing the restore has started. You can follow its progress below. You may need to log in again when it finishes."
+msgstr ""
+
+#: includes/class-admin.php:572
+msgid "The migration has started. You can follow its progress below. When it finishes, you need to log in again with the user name and password of the original site (the login page address also becomes that of the original site). After logging in again, you can see the result in \"Last restore\" on this screen."
+msgstr ""
+
+#: includes/class-admin.php:573
+msgid "A backup or restore is running now. Try again after it finishes."
+msgstr ""
+
+#: includes/class-admin.php:574
+msgid "The domain name did not match, so nothing was done."
+msgstr ""
+
+#: includes/class-admin.php:575
+msgid "The request was not valid, so nothing was done."
+msgstr ""
+
+#: includes/class-admin.php:576
+msgid "It cannot start because the settings file is incomplete."
+msgstr ""
+
+#: includes/class-admin.php:580
+msgid "Status and backups"
+msgstr ""
+
+#: includes/class-admin.php:580
+#: includes/class-admin.php:1190
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:580
+#: includes/class-admin.php:603
+msgid "Server check"
+msgstr ""
+
+#. translators: 1: plugin version, 2: tested WordPress and PHP versions, 3: versions on this site
+#: includes/class-admin.php:600
+msgid "This version (%1$s) has been tested up to %2$s. This site runs %3$s. A newer version is recommended."
+msgstr ""
+
+#: includes/class-admin.php:601
+msgctxt "between WordPress and PHP versions"
+msgid " and "
+msgstr ""
+
+#: includes/class-admin.php:641
+msgid "← Back"
+msgstr ""
+
+#: includes/class-admin.php:657
+msgid "A backup or restore is running now."
+msgstr ""
+
+#: includes/class-admin.php:658
+msgid " Buttons are hidden until it finishes. You can follow its progress in \"Latest log\" below."
+msgstr ""
+
+#: includes/class-admin.php:694
+#: includes/class-admin.php:1088
+msgid "← Back to the list"
+msgstr ""
+
+#: includes/class-admin.php:697
+msgid "Backups cannot be read because S3 is not set up (no key)."
+msgstr ""
+
+#: includes/class-admin.php:717
+msgid "This backup was not found or did not finish, so it cannot be used."
+msgstr ""
+
+#: includes/class-admin.php:732
+msgid "Move the site in this backup to this site"
+msgstr ""
+
+#: includes/class-admin.php:732
+msgid "Restore to this point"
+msgstr ""
+
+#: includes/class-admin.php:734
+msgid "Backup time"
+msgstr ""
+
+#: includes/class-admin.php:735
+#: includes/class-admin.php:1352
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:736
+#: includes/class-admin.php:1232
+#: includes/class-admin.php:1352
+msgid "Size"
+msgstr ""
+
+#: includes/class-admin.php:738
+msgid "Location"
+msgstr ""
+
+#: includes/class-admin.php:741
+msgid "Site in the backup"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "This site"
+msgstr ""
+
+#. translators: 1: date and time of the backup, 2: URL of the site in the backup
+#: includes/class-admin.php:763
+msgid "The current content of this site (posts, images, settings, users) will be replaced with the content of %2$s as of %1$s."
+msgstr ""
+
+#: includes/class-admin.php:764
+msgid "The database connection settings (wp-config.php) of this server are kept."
+msgstr ""
+
+#. translators: 1: old URL, 2: new URL
+#: includes/class-admin.php:768
+msgid "URLs in the database will be changed from %1$s to %2$s (email addresses, such as the sender of contact forms, are not changed)."
+msgstr ""
+
+#: includes/class-admin.php:771
+msgid "When it finishes, you need to log in again with the user name and password of the original site. The login page address also becomes that of the original site (if it was changed with a plugin such as SiteGuard)."
+msgstr ""
+
+#: includes/class-admin.php:772
+msgid "Before moving, the current state is saved on the server. If something goes wrong, you can go back with \"Undo the restore\" on this screen."
+msgstr ""
+
+#: includes/class-admin.php:774
+msgid "When restoring as a migration"
+msgstr ""
+
+#: includes/class-admin.php:775
+msgid "Cannot restore as a migration"
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:780
+msgid "Changes made after %s (posts, images, settings, contact form records, etc.) will be lost."
+msgstr ""
+
+#: includes/class-admin.php:781
+msgid "The site keeps running while the backup is downloaded and loaded; it only switches over at the end."
+msgstr ""
+
+#: includes/class-admin.php:782
+msgid "Login information also goes back to that point, so you may need to log in again afterwards."
+msgstr ""
+
+#: includes/class-admin.php:783
+msgid "Before restoring, the current state is saved on the server. If something goes wrong, you can go back with \"Undo the restore\" on this screen."
+msgstr ""
+
+#: includes/class-admin.php:786
+msgid "This backup is from another site (or another location). Restoring it as the same site may fail because the connection settings differ. Usually, choose \"Restore as a migration\"."
+msgstr ""
+
+#: includes/class-admin.php:788
+msgid "When restoring as the same site"
+msgstr ""
+
+#: includes/class-admin.php:798
+msgid "How to restore"
+msgstr ""
+
+#: includes/class-admin.php:801
+msgid "Restore as a migration (keep this server's connection settings and adjust URLs and paths to this site)"
+msgstr ""
+
+#: includes/class-admin.php:804
+msgid "Everything (the whole public folder and the database) — restore as the same site"
+msgstr ""
+
+#: includes/class-admin.php:805
+msgid "Database only (posts, settings, etc.; image and plugin files stay as they are) — restore as the same site"
+msgstr ""
+
+#: includes/class-admin.php:806
+msgid "Files only (the whole public folder; the database stays as it is) — restore as the same site"
+msgstr ""
+
+#: includes/class-admin.php:827
+msgid "When restoring as a migration, ask search engines not to index the site (for test copies)"
+msgstr ""
+
+#. translators: %s: domain name of this site
+#: includes/class-admin.php:830
+#: includes/class-admin.php:1123
+msgid "Confirm"
+msgstr ""
+
+#. translators: %s: domain name of this site
+#: includes/class-admin.php:830
+msgid "To prevent mistakes, type the domain name of this site, %s."
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:835
+msgid "Overwrite this site and migrate (backup from %s)"
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:837
+msgid "Overwrite this site and restore (backup from %s)"
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:839
+msgid "Overwrite this site's database and restore (backup from %s)"
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:841
+msgid "Overwrite this site's files and restore (backup from %s)"
+msgstr ""
+
+#: includes/class-admin.php:852
+msgid "Clicking the button below starts at once. There is no further confirmation."
+msgstr ""
+
+#: includes/class-admin.php:863
+msgid "With WP-CLI:"
+msgstr ""
+
+#: includes/class-admin.php:879
+msgid "1. S3 location and backups to keep"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "Bucket name"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "The name of the bucket you created in AWS S3."
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "Region"
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "Tokyo is ap-northeast-1, Osaka is ap-northeast-3."
+msgstr ""
+
+#: includes/class-admin.php:886
+msgid "Location (prefix)"
+msgstr ""
+
+#: includes/class-admin.php:886
+msgid "The name of the folder inside the bucket. Usually leave it as wpbackup. To keep several sites in one bucket, separate them like wpbackup/site-name."
+msgstr ""
+
+#: includes/class-admin.php:887
+msgid "Number of backups to keep"
+msgstr ""
+
+#: includes/class-admin.php:887
+msgctxt "unit after the number to keep"
+msgid "backups"
+msgstr ""
+
+#: includes/class-admin.php:887
+msgid "After a successful backup, older ones are deleted (0 keeps them all). With daily backups, 7 keeps one week."
+msgstr ""
+
+#: includes/class-admin.php:888
+msgid "Email on failure"
+msgstr ""
+
+#: includes/class-admin.php:888
+msgid "Leave empty to send nothing."
+msgstr ""
+
+#: includes/class-admin.php:893
+msgid "Keys to accept"
+msgstr ""
+
+#: includes/class-admin.php:893
+msgid "See the table in \"2. S3 keys\" for the difference. \"Secure only\" refuses keys that look broadly privileged, as a best-effort check (AWS does not always reveal a key's full permissions, so a strong key may still be accepted if its scope cannot be determined). It does not remove the key you have now (it is checked when you replace it)."
+msgstr ""
+
+#: includes/class-admin.php:895
+msgid "Save location and backups to keep"
+msgstr ""
+
+#: includes/class-admin.php:899
+msgid "2. S3 keys"
+msgstr ""
+
+#: includes/class-admin.php:900
+msgid "Either way, you only enter two values, the \"Access key ID\" and the \"Secret access key\", and the plugin works the same. The difference is how far a key reaches if it leaks (if the site is taken over and the key is read)."
+msgstr ""
+
+#: includes/class-admin.php:901
+msgid "Key to use"
+msgstr ""
+
+#: includes/class-admin.php:901
+msgid "Reach if leaked"
+msgstr ""
+
+#: includes/class-admin.php:903
+msgid "Simple"
+msgstr ""
+
+#: includes/class-admin.php:903
+msgid "A key of an IAM user you already have. Recommended: an IAM user with only the AWS-managed \"AmazonS3FullAccess\" attached (no JSON to paste)"
+msgstr ""
+
+#: includes/class-admin.php:903
+msgid "All S3 buckets (the whole AWS account for an administrator key)"
+msgstr ""
+
+#: includes/class-admin.php:904
+msgid "Secure"
+msgstr ""
+
+#: includes/class-admin.php:904
+msgid "A key of a dedicated IAM user that can only use this location in this bucket (paste the JSON from \"AWS setup\" below). Choose this if your organization requires dedicated users"
+msgstr ""
+
+#: includes/class-admin.php:904
+msgid "Writing and deleting only in this backup location; listing and reading the whole bucket (to move backups between sites). It cannot delete permanently, so with versioning and the lifecycle rule below, deleted backups can be recovered for 14 days"
+msgstr ""
+
+#: includes/class-admin.php:905
+msgid "Not accepted"
+msgstr ""
+
+#: includes/class-admin.php:905
+msgid "The root key of the AWS account"
+msgstr ""
+
+#: includes/class-admin.php:905
+msgid "Its permissions cannot be limited and the whole account could be taken over, so it is not accepted in either version"
+msgstr ""
+
+#: includes/class-admin.php:911
+msgid "One key can be shared by several sites, but then each site can also read the other sites' backups that the key can reach. To keep sites apart, make one IAM user (and key) per site."
+msgstr ""
+
+#: includes/class-admin.php:915
+#: includes/class-admin.php:1194
+#: includes/class-admin.php:1195
+msgid "Not set"
+msgstr ""
+
+#. translators: %s: path of the shared key file
+#: includes/class-admin.php:917
+msgid " (this site's settings file)"
+msgstr ""
+
+#. translators: %s: path of the shared key file
+#: includes/class-admin.php:917
+msgid " (key file shared on this server: %s)"
+msgstr ""
+
+#. translators: %s: ARN of the key owner
+#: includes/class-admin.php:922
+msgid "Owner: %s"
+msgstr ""
+
+#: includes/class-admin.php:927
+msgid "This site accepts only secure keys. Replace this key with a dedicated key."
+msgstr ""
+
+#: includes/class-admin.php:930
+msgid "Current key"
+msgstr ""
+
+#: includes/class-admin.php:933
+msgid "Keys can only be entered on a page opened over https. Open this page again with https://."
+msgstr ""
+
+#: includes/class-admin.php:939
+msgid "Access key ID"
+msgstr ""
+
+#: includes/class-admin.php:939
+msgid "20 characters starting with AKIA."
+msgstr ""
+
+#: includes/class-admin.php:940
+msgid "Secret access key"
+msgstr ""
+
+#: includes/class-admin.php:940
+msgid "40 characters. It is not shown on screen after saving."
+msgstr ""
+
+#: includes/class-admin.php:943
+msgid "Before saving, listing, writing and reading in S3 are tested, and the key owner and permission scope are shown. Root keys are not accepted. "
+msgstr ""
+
+#: includes/class-admin.php:945
+msgid "Because only secure keys are accepted, keys for all of S3 or with administrator rights are also refused. "
+msgstr ""
+
+#: includes/class-admin.php:946
+msgid "Keys for all of S3 or with administrator rights (simple) are accepted with a warning. "
+msgstr ""
+
+#: includes/class-admin.php:947
+msgid "Keys are saved in a settings file outside the public folder, not in the database."
+msgstr ""
+
+#: includes/class-admin.php:948
+msgid "Check and save the key"
+msgstr ""
+
+#: includes/class-admin.php:953
+msgid "3. Automatic backup schedule"
+msgstr ""
+
+#: includes/class-admin.php:954
+msgid "Backups run from the WordPress schedule. The schedule lives inside WordPress, so it goes away together with the site. Deactivating this plugin removes it (it comes back when you activate it again)."
+msgstr ""
+
+#. translators: %s: date and time of the next scheduled run
+#: includes/class-admin.php:964
+msgid "WordPress schedule: next run %s"
+msgstr ""
+
+#: includes/class-admin.php:965
+msgid "Not in the WordPress schedule"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin.php:968
+msgid "Server cron (wp-cron.php): last ran %s"
+msgstr ""
+
+#: includes/class-admin.php:969
+msgid "Server cron (wp-cron.php): no runs seen yet"
+msgstr ""
+
+#: includes/class-admin.php:970
+msgid "Current status"
+msgstr ""
+
+#: includes/class-admin.php:977
+msgid "Back up automatically (WordPress schedule)"
+msgstr ""
+
+#: includes/class-admin.php:978
+#: includes/class-schedule.php:62
+msgid "Do not back up automatically"
+msgstr ""
+
+#: includes/class-admin.php:984
+msgid "Method"
+msgstr ""
+
+#: includes/class-admin.php:984
+msgid "The WordPress schedule runs when the site gets a visit, so the time may shift. To run it on time, register the line shown below in your server cron."
+msgstr ""
+
+#: includes/class-admin.php:986
+msgid "Daily"
+msgstr ""
+
+#: includes/class-admin.php:986
+msgid "Weekly"
+msgstr ""
+
+#: includes/class-admin.php:992
+msgid " (weekly only)"
+msgstr ""
+
+#: includes/class-admin.php:993
+msgid "Frequency"
+msgstr ""
+
+#: includes/class-admin.php:998
+msgctxt "hour, after the hour box"
+msgid "h"
+msgstr ""
+
+#: includes/class-admin.php:1005
+msgctxt "minutes, after the minute box"
+msgid "min"
+msgstr ""
+
+#. translators: 1: site time zone such as Asia/Tokyo, 2: link text to the WordPress general settings
+#: includes/class-admin.php:1008
+msgid "Set in the site time (%1$s; the time zone in %2$s)."
+msgstr ""
+
+#. translators: 1: site time zone such as Asia/Tokyo, 2: link text to the WordPress general settings
+#: includes/class-admin.php:1008
+msgid "Settings → General"
+msgstr ""
+
+#: includes/class-admin.php:1009
+msgid " Late at night, when there are few visits, is recommended."
+msgstr ""
+
+#: includes/class-admin.php:1010
+msgid "Time"
+msgstr ""
+
+#: includes/class-admin.php:1012
+msgid "Save schedule"
+msgstr ""
+
+#: includes/class-admin.php:1016
+msgid "To run on time (recommended)"
+msgstr ""
+
+#: includes/class-admin.php:1017
+msgid "Register the line below in the cron settings of your server control panel. It runs the WordPress schedule every 15 minutes, so backups start close to the set time, and because it runs from the command line, large sites are not cut off by the time limit of web pages."
+msgstr ""
+
+#: includes/class-admin.php:1019
+msgid "The PHP path differs by server; use the same PHP version as the site. If you cannot register a command, set an external cron service (such as cron-job.org) to open this URL every 15 minutes:"
+msgstr ""
+
+#: includes/class-admin.php:1021
+msgid "When you delete the site, also delete this line from the server cron."
+msgstr ""
+
+#: includes/class-admin.php:1026
+msgid "4. AWS setup (first time only)"
+msgstr ""
+
+#: includes/class-admin.php:1034
+msgid "For both versions"
+msgstr ""
+
+#: includes/class-admin.php:1036
+msgid "Open S3 in the AWS console and create a bucket (choose the region; leave \"Block all public access\" on)."
+msgstr ""
+
+#: includes/class-admin.php:1037
+msgid "Recommended: turn on \"Bucket Versioning\" in the bucket's \"Properties\" (deleted backups are kept as previous versions and can be recovered; with the lifecycle rule below, they are cleaned up after 14 days)."
+msgstr ""
+
+#: includes/class-admin.php:1038
+msgid "Recommended: in the bucket's \"Management\", create a lifecycle rule with the content below (it cleans up deleted objects and uploads that stopped midway)."
+msgstr ""
+
+#: includes/class-admin.php:1040
+msgid "Simple (start without pasting JSON)"
+msgstr ""
+
+#: includes/class-admin.php:1042
+msgid "Open IAM and create a user for backups with \"Create user\" (no console access needed). If you use the key of an IAM user you already have, you can skip this step (an administrator key is not recommended, because a leak would do a lot of damage)."
+msgstr ""
+
+#: includes/class-admin.php:1043
+msgid "In \"Set permissions\", choose \"Attach policies directly\", find \"AmazonS3FullAccess\", check it and create the user (permission to use S3 only)."
+msgstr ""
+
+#: includes/class-admin.php:1044
+msgid "In that user's \"Security credentials\", choose \"Create access key\" with the use case \"Application running outside AWS\". Enter the access key ID and secret access key shown into \"2. S3 keys\" above (the secret is shown only at this time)."
+msgstr ""
+
+#: includes/class-admin.php:1046
+msgid "Secure (a dedicated key for this bucket only)"
+msgstr ""
+
+#: includes/class-admin.php:1048
+msgid "Open IAM and create a user just for this site (or this server) with \"Create user\" (no console access needed; create it without permissions)."
+msgstr ""
+
+#: includes/class-admin.php:1049
+msgid "In that user's \"Add permissions\", choose \"Create inline policy\" and paste the policy below into \"JSON\" (writing and deleting only in this location, listing and reading the whole bucket; no permission to delete backups permanently)."
+msgstr ""
+
+#: includes/class-admin.php:1050
+msgid "In that user's \"Security credentials\", choose \"Create access key\" with the use case \"Application running outside AWS\". Enter the key shown into \"2. S3 keys\" above."
+msgstr ""
+
+#: includes/class-admin.php:1051
+msgid "If your organization uses only dedicated keys, set \"Keys to accept\" in \"1.\" above to \"secure only\" (keys that look broadly privileged are then refused, as a best-effort check — AWS does not always reveal a key's full permissions)."
+msgstr ""
+
+#. translators: %s: bucket and prefix, or a note that the name appears after saving
+#: includes/class-admin.php:1054
+msgid "Policy for the secure IAM user (%s)"
+msgstr ""
+
+#. translators: %s: bucket and prefix, or a note that the name appears after saving
+#: includes/class-admin.php:1054
+msgid "the name appears once you save the bucket name"
+msgstr ""
+
+#: includes/class-admin.php:1056
+msgid "Lifecycle rule (for reference; in the console, choose the same settings on screen)"
+msgstr ""
+
+#. translators: %s: prefix such as wpbackup
+#: includes/class-admin.php:1059
+msgid "In the console: limit the scope to the prefix \"%s/\", and choose \"Permanently delete noncurrent versions of objects\" after 14 days and \"Delete expired object delete markers or incomplete multipart uploads\" (incomplete multipart uploads after 7 days)."
+msgstr ""
+
+#: includes/class-admin.php:1065
+msgid "Does it work on this server?"
+msgstr ""
+
+#: includes/class-admin.php:1065
+msgid "This only reads; nothing is changed."
+msgstr ""
+
+#: includes/class-admin.php:1066
+msgid "Warning"
+msgstr ""
+
+#: includes/class-admin.php:1066
+msgid "Not usable"
+msgstr ""
+
+#: includes/class-admin.php:1067
+msgid "Item"
+msgstr ""
+
+#: includes/class-admin.php:1067
+#: includes/class-admin.php:1230
+#: includes/class-admin.php:1301
+msgid "Result"
+msgstr ""
+
+#: includes/class-admin.php:1067
+msgid "Details"
+msgstr ""
+
+#: includes/class-admin.php:1077
+msgid "Move from a backup in another location"
+msgstr ""
+
+#: includes/class-admin.php:1078
+msgid "You can move a backup of another site to this site (moving servers or domains, a temporary site during trouble, etc.). Only buckets that this server's key can read."
+msgstr ""
+
+#: includes/class-admin.php:1081
+#: includes/class-admin.php:1391
+#: includes/class-settings.php:246
+msgid "bucket-name"
+msgstr ""
+
+#: includes/class-admin.php:1082
+msgid "Show list"
+msgstr ""
+
+#: includes/class-admin.php:1097
+msgid "This saved state was not found or has already been used."
+msgstr ""
+
+#: includes/class-admin.php:1101
+#: includes/class-admin.php:1282
+#: includes/class-admin.php:1399
+msgid "Undo the restore"
+msgstr ""
+
+#: includes/class-admin.php:1103
+msgid "Restored at"
+msgstr ""
+
+#: includes/class-admin.php:1104
+msgid "What was restored then"
+msgstr ""
+
+#. translators: %s: database name
+#: includes/class-admin.php:1108
+msgid "Database %s"
+msgstr ""
+
+#: includes/class-admin.php:1111
+msgid "The whole public folder"
+msgstr ""
+
+#: includes/class-admin.php:1113
+msgid "What will be put back"
+msgstr ""
+
+#: includes/class-admin.php:1116
+msgid "This returns the site to the state just before the restore. Changes made after the restore (posts, settings, etc.) will be lost. You may need to log in again when it finishes."
+msgstr ""
+
+#. translators: %s: domain name of this site
+#: includes/class-admin.php:1123
+msgid "Type the domain name of this site, %s."
+msgstr ""
+
+#: includes/class-admin.php:1125
+msgid "Go back to the state before the restore"
+msgstr ""
+
+#: includes/class-admin.php:1133
+msgid "Not set (you can set it in \"Settings\")"
+msgstr ""
+
+#: includes/class-admin.php:1154
+msgid "No backup has been taken yet."
+msgstr ""
+
+#: includes/class-admin.php:1156
+msgid "The last backup failed."
+msgstr ""
+
+#: includes/class-admin.php:1158
+msgid "A backup is running now."
+msgstr ""
+
+#: includes/class-admin.php:1160
+msgid "The last backup stopped midway."
+msgstr ""
+
+#: includes/class-admin.php:1162
+msgid "The last backup did not finish (it is still running, or it stopped)."
+msgstr ""
+
+#: includes/class-admin.php:1164
+msgid "More than 2 days have passed since the last backup."
+msgstr ""
+
+#: includes/class-admin.php:1166
+msgid "The last backup succeeded (with warnings)."
+msgstr ""
+
+#: includes/class-admin.php:1166
+msgid "The last backup succeeded."
+msgstr ""
+
+#: includes/class-admin.php:1170
+#: includes/class-admin.php:1223
+msgid "Last backup"
+msgstr ""
+
+#: includes/class-admin.php:1172
+msgid "Last successful backup in S3"
+msgstr ""
+
+#: includes/class-admin.php:1172
+msgid "Could not read the list"
+msgstr ""
+
+#: includes/class-admin.php:1172
+msgid "None yet"
+msgstr ""
+
+#: includes/class-admin.php:1173
+#: includes/class-admin.php:1202
+msgid "Automatic backups"
+msgstr ""
+
+#: includes/class-admin.php:1175
+msgid "Backups kept in S3"
+msgstr ""
+
+#. translators: 1: number of backups in S3, 2: number to keep
+#: includes/class-admin.php:1177
+msgid "%1$d (keeping %2$d)"
+msgstr ""
+
+#. translators: %d: number of backups in S3
+#: includes/class-admin.php:1179
+msgid "%d (old ones are not deleted)"
+msgstr ""
+
+#: includes/class-admin.php:1193
+msgid "Settings file"
+msgstr ""
+
+#: includes/class-admin.php:1193
+msgid " (not created yet)"
+msgstr ""
+
+#: includes/class-admin.php:1194
+#: includes/class-admin.php:1239
+msgid "Destination"
+msgstr ""
+
+#: includes/class-admin.php:1195
+msgid "Access key"
+msgstr ""
+
+#: includes/class-admin.php:1196
+msgid "Backups to keep"
+msgstr ""
+
+#. translators: %d: number of backups to keep
+#: includes/class-admin.php:1198
+msgid "%d (older ones are deleted after a successful backup)"
+msgstr ""
+
+#: includes/class-admin.php:1199
+msgid "Not deleted (left to the S3 lifecycle rule)"
+msgstr ""
+
+#: includes/class-admin.php:1200
+msgid "Notification on failure"
+msgstr ""
+
+#: includes/class-admin.php:1200
+msgid "Not sent"
+msgstr ""
+
+#. translators: 1: database name, 2: table prefix
+#: includes/class-admin.php:1205
+msgid "Databases"
+msgstr ""
+
+#. translators: 1: database name, 2: table prefix
+#: includes/class-admin.php:1205
+msgid "%1$s (tables starting with %2$s)"
+msgstr ""
+
+#. translators: %s: path of the public folder
+#: includes/class-admin.php:1207
+msgid "Files"
+msgstr ""
+
+#. translators: %s: path of the public folder
+#: includes/class-admin.php:1207
+msgid "All of %s (except caches, etc.)"
+msgstr ""
+
+#: includes/class-admin.php:1212
+msgid "Change settings"
+msgstr ""
+
+#: includes/class-admin.php:1212
+msgid "Check whether it works on this server"
+msgstr ""
+
+#: includes/class-admin.php:1216
+msgid "Not connected to S3 yet. Enter the bucket and key in \"Settings\" (if this is your first time, start from \"AWS setup\" on the settings screen)."
+msgstr ""
+
+#: includes/class-admin.php:1229
+#: includes/class-admin.php:1290
+#: includes/class-admin.php:1352
+msgid "Date"
+msgstr ""
+
+#. translators: %d: number of seconds
+#: includes/class-admin.php:1236
+msgid "Time taken"
+msgstr ""
+
+#. translators: %d: number of seconds
+#: includes/class-admin.php:1236
+#: includes/class-check.php:61
+msgid "%d seconds"
+msgstr ""
+
+#: includes/class-admin.php:1242
+#: includes/class-admin.php:1303
+msgid "Error"
+msgstr ""
+
+#: includes/class-admin.php:1245
+msgid "Warnings"
+msgstr ""
+
+#: includes/class-admin.php:1250
+msgid "More than 2 days have passed since the last backup. Please check the cron settings."
+msgstr ""
+
+#: includes/class-admin.php:1253
+msgid "No records yet."
+msgstr ""
+
+#: includes/class-admin.php:1259
+msgid "Back up now"
+msgstr ""
+
+#. translators: %d: number of backups to keep
+#: includes/class-admin.php:1263
+msgid "After it succeeds, backups older than the newest %d are deleted from S3 (the same as the automatic backups)."
+msgstr ""
+
+#: includes/class-admin.php:1264
+msgid "Old backups are not deleted (left to the S3 lifecycle rule)."
+msgstr ""
+
+#: includes/class-admin.php:1278
+msgid "Last restore"
+msgstr ""
+
+#: includes/class-admin.php:1282
+msgid "Migration (from another site's backup)"
+msgstr ""
+
+#: includes/class-admin.php:1283
+msgid "Operation"
+msgstr ""
+
+#: includes/class-admin.php:1283
+#: includes/class-admin.php:1397
+msgid "Restore"
+msgstr ""
+
+#: includes/class-admin.php:1285
+msgid "Backup location"
+msgstr ""
+
+#: includes/class-admin.php:1288
+msgid "URL moved to"
+msgstr ""
+
+#. translators: %s: date and time of the backup
+#: includes/class-admin.php:1295
+msgid " (as of %s)"
+msgstr ""
+
+#: includes/class-admin.php:1297
+msgid "Restored from"
+msgstr ""
+
+#: includes/class-admin.php:1298
+msgid "Everything"
+msgstr ""
+
+#: includes/class-admin.php:1298
+msgid "Database only"
+msgstr ""
+
+#: includes/class-admin.php:1298
+msgid "Files only"
+msgstr ""
+
+#: includes/class-admin.php:1299
+msgid "Scope"
+msgstr ""
+
+#. translators: %s: date and time of the restore
+#: includes/class-admin.php:1312
+msgid "You can undo the restore made at %s and go back to the state just before it."
+msgstr ""
+
+#: includes/class-admin.php:1314
+msgid "Undo the restore…"
+msgstr ""
+
+#. translators: 1: folder on the server, 2: number of saved states, 3: number kept
+#: includes/class-admin.php:1321
+msgid "There are %2$d saved states from before restores on the server (%1$s), and each one uses the space of one site. The newest %3$d are kept; older ones are deleted after the next restore."
+msgstr ""
+
+#. translators: %s: s3://bucket/prefix
+#: includes/class-admin.php:1330
+#: includes/class-admin.php:1335
+msgid "Backups in S3"
+msgstr ""
+
+#. translators: %s: s3://bucket/prefix
+#: includes/class-admin.php:1335
+msgid "Backups in %s"
+msgstr ""
+
+#: includes/class-admin.php:1337
+msgid "Clicking \"Move to this site\" opens a confirmation screen (nothing is moved just by clicking)."
+msgstr ""
+
+#: includes/class-admin.php:1347
+msgid "None yet."
+msgstr ""
+
+#: includes/class-admin.php:1350
+msgid "Download links work for 15 minutes only. "
+msgstr ""
+
+#: includes/class-admin.php:1350
+msgid "Clicking \"Restore to this point\" opens a confirmation screen (nothing is restored just by clicking)."
+msgstr ""
+
+#: includes/class-admin.php:1352
+msgctxt "column of the backup list"
+msgid "Files"
+msgstr ""
+
+#: includes/class-admin.php:1352
+msgctxt "column of the backup list"
+msgid "Restore"
+msgstr ""
+
+#: includes/class-admin.php:1369
+msgid "Unusable because it did not finish"
+msgstr ""
+
+#: includes/class-admin.php:1371
+msgid "Unavailable while running"
+msgstr ""
+
+#: includes/class-admin.php:1373
+msgid "Move to this site…"
+msgstr ""
+
+#: includes/class-admin.php:1375
+msgid "Restore to this point…"
+msgstr ""
+
+#: includes/class-admin.php:1392
+msgid "How to use (WP-CLI)"
+msgstr ""
+
+#: includes/class-admin.php:1392
+msgid "The same work can be done from the command line. It runs without the time limit of web pages, so it suits large sites."
+msgstr ""
+
+#: includes/class-admin.php:1395
+msgid "Backup"
+msgstr ""
+
+#: includes/class-admin.php:1396
+msgid "List"
+msgstr ""
+
+#: includes/class-admin.php:1398
+msgid "Migration (from another site)"
+msgstr ""
+
+#: includes/class-admin.php:1400
+msgid "Finish work that is running"
+msgstr ""
+
+#: includes/class-admin.php:1401
+msgid "Delete old backups"
+msgstr ""
+
+#: includes/class-admin.php:1402
+msgid "Test the S3 connection"
+msgstr ""
+
+#: includes/class-admin.php:1420
+msgid "Latest log"
+msgstr ""
+
+#. translators: 1: plugin version, 2: tested WordPress and PHP versions
+#: includes/class-check.php:32
+msgid "This version"
+msgstr ""
+
+#. translators: 1: plugin version, 2: tested WordPress and PHP versions
+#: includes/class-check.php:32
+msgid "%1$s (tested with %2$s)"
+msgstr ""
+
+#: includes/class-check.php:40
+msgid "Compression (zlib)"
+msgstr ""
+
+#: includes/class-check.php:40
+#: includes/class-check.php:51
+msgid "Available"
+msgstr ""
+
+#: includes/class-check.php:40
+msgid "Not available. The zlib extension of PHP is required"
+msgstr ""
+
+#: includes/class-check.php:51
+msgid "Checksums across steps"
+msgstr ""
+
+#: includes/class-check.php:51
+msgid "Not available on this PHP"
+msgstr ""
+
+#: includes/class-check.php:56
+msgid "PHP memory"
+msgstr ""
+
+#: includes/class-check.php:56
+msgid "Unlimited"
+msgstr ""
+
+#: includes/class-check.php:57
+msgid ". This is low; rows with very large values may not fit"
+msgstr ""
+
+#: includes/class-check.php:59
+msgid "PHP time limit"
+msgstr ""
+
+#: includes/class-check.php:62
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of seconds
+#: includes/class-check.php:64
+msgid ". Work from web pages is split into steps of %d seconds"
+msgstr ""
+
+#: includes/class-check.php:67
+msgid "Work folder"
+msgstr ""
+
+#: includes/class-check.php:74
+msgid " (under uploads, protected from the web; the server does not allow a folder outside the public folder)"
+msgstr ""
+
+#: includes/class-check.php:75
+msgid " (outside the public folder)"
+msgstr ""
+
+#: includes/class-check.php:76
+msgid ". Not writable"
+msgstr ""
+
+#: includes/class-check.php:90
+msgid "Backup scope"
+msgstr ""
+
+#. translators: 1: the WordPress folder path, 2: a list of folders outside it that are also included
+#: includes/class-check.php:94
+msgid "The WordPress folder (%1$s), and these folders outside it, which are also backed up: %2$s."
+msgstr ""
+
+#: includes/class-check.php:102
+msgid "Free space"
+msgstr ""
+
+#: includes/class-check.php:106
+msgid "Unknown"
+msgstr ""
+
+#. translators: %s: free space
+#: includes/class-check.php:109
+msgid "%s left"
+msgstr ""
+
+#. translators: %s: size of the last backup
+#: includes/class-check.php:114
+msgid ". Enough to back up and to restore the last backup (%s)"
+msgstr ""
+
+#. translators: %s: size of the last backup
+#: includes/class-check.php:116
+msgid ". Enough to back up. To restore, about three times the last backup (%s) is needed"
+msgstr ""
+
+#: includes/class-check.php:122
+msgid "S3 connection"
+msgstr ""
+
+#. translators: %s: s3://bucket/prefix
+#: includes/class-check.php:127
+msgid "%s is readable"
+msgstr ""
+
+#: includes/class-check.php:131
+msgid " (outgoing connections may be blocked)"
+msgstr ""
+
+#: includes/class-check.php:137
+msgid "Key permissions"
+msgstr ""
+
+#: includes/class-check.php:138
+msgid ". This is a best-effort estimate: AWS does not always reveal a key's full permissions, so a broadly privileged key can be reported as limited"
+msgstr ""
+
+#: includes/class-check.php:139
+msgid ". A broadly privileged key is refused when it can be identified as such; replace it with a dedicated key"
+msgstr ""
+
+#: includes/class-check.php:139
+msgid ". Usable as a simple key (a leaked key reaches widely, so a dedicated key is recommended)"
+msgstr ""
+
+#: includes/class-check.php:141
+msgid "Not set up yet (enter the bucket and key on the settings screen)"
+msgstr ""
+
+#: includes/class-check.php:151
+msgid "Requests to itself (loopback)"
+msgstr ""
+
+#: includes/class-check.php:152
+msgid "Work continues in the background right away"
+msgstr ""
+
+#: includes/class-check.php:153
+msgid "Do not get through. Work continues from the WordPress schedule and while the admin screen is open; registering the server cron line on the settings screen is recommended"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-check.php:161
+#: includes/class-check.php:163
+#: includes/class-check.php:165
+msgid "Schedule"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-check.php:161
+msgid "The server cron runs wp-cron.php (last %s)"
+msgstr ""
+
+#: includes/class-check.php:163
+msgid "DISABLE_WP_CRON is set, but wp-cron.php has not run from the server cron recently. Automatic backups do not run; register the line shown on the settings screen"
+msgstr ""
+
+#: includes/class-check.php:165
+msgid "Runs when the site gets a visit. To run on time, register the line shown on the settings screen in the server cron"
+msgstr ""
+
+#. translators: 1: WordPress version, 2: PHP version
+#: includes/class-check.php:181
+msgid "WordPress %1$s and PHP %2$s"
+msgstr ""
+
+#: includes/class-check.php:218
+msgid " (8.0 or later is required)"
+msgstr ""
+
+#. translators: 1: WordPress or PHP, 2: tested version
+#: includes/class-check.php:231
+msgid ". This version has been tested up to %1$s %2$s. A newer version is recommended (if you keep using this one, check that \"Back up now\" succeeds)"
+msgstr ""
+
+#: includes/class-schedule.php:41
+msgid "The schedule method is not valid."
+msgstr ""
+
+#: includes/class-schedule.php:45
+msgid "The frequency is not valid."
+msgstr ""
+
+#: includes/class-schedule.php:50
+msgid "The time or day of the week is not valid."
+msgstr ""
+
+#. translators: 1: day of the week, 2: time such as 3:00
+#: includes/class-schedule.php:68
+msgid "Weekly on %1$s at %2$s"
+msgstr ""
+
+#. translators: %s: time such as 3:00
+#: includes/class-schedule.php:71
+msgid "Daily at %s"
+msgstr ""
+
+#: includes/class-schedule.php:73
+msgid " (WordPress schedule)"
+msgstr ""
+
+#. translators: %s: date and time of the next run
+#: includes/class-schedule.php:89
+msgid "Added to the WordPress schedule. The next run is around %s (it runs when the site gets a visit)."
+msgstr ""
+
+#. translators: %s: date and time of the next run
+#: includes/class-schedule.php:89
+msgid "(unknown)"
+msgstr ""
+
+#: includes/class-settings.php:18
+msgid "Also accept simple keys (keys of an IAM user you already have work too; a warning is shown if the permissions are strong)"
+msgstr ""
+
+#: includes/class-settings.php:19
+msgid "Accept only secure keys (only dedicated keys that can use just this bucket; for organizations that require dedicated IAM users)"
+msgstr ""
+
+#: includes/class-settings.php:27
+msgid "Root key of the AWS account (not usable)"
+msgstr ""
+
+#: includes/class-settings.php:28
+msgid "Administrator level (can use the whole AWS account; a leak means the whole account is taken over)"
+msgstr ""
+
+#: includes/class-settings.php:29
+msgid "All of S3 (can also read and delete other buckets)"
+msgstr ""
+
+#: includes/class-settings.php:30
+msgid "Limited permissions (the checks found no access to other AWS services or to buckets it is not allowed to use)"
+msgstr ""
+
+#: includes/class-settings.php:31
+msgid "Could not be confirmed"
+msgstr ""
+
+#: includes/class-settings.php:47
+msgid "The bucket name is not valid (lowercase letters, digits, hyphens and dots; 3 to 63 characters)."
+msgstr ""
+
+#: includes/class-settings.php:52
+msgid "The region is not valid (for example, ap-northeast-1)."
+msgstr ""
+
+#: includes/class-settings.php:57
+msgid "The location (prefix) contains characters that cannot be used (only letters, digits, and . _ - /)."
+msgstr ""
+
+#: includes/class-settings.php:62
+msgid "Enter a number of backups to keep from 0 to 365 (0 keeps them all)."
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "The notification email address is not valid."
+msgstr ""
+
+#: includes/class-settings.php:72
+msgid "The choice of keys to accept is not valid."
+msgstr ""
+
+#: includes/class-settings.php:119
+msgid "The access key ID has the wrong format (20 characters starting with AKIA)."
+msgstr ""
+
+#: includes/class-settings.php:122
+msgid "The secret access key is not 40 characters long."
+msgstr ""
+
+#: includes/class-settings.php:125
+msgid "Save the bucket name and region first."
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "This is the root key of the AWS account. A root key cannot be limited, and if it leaks the whole account is taken over, so it cannot be used. Enter the key of an IAM user (\"AWS setup\" below)."
+msgstr ""
+
+#. translators: %s: permission scope of the key
+#: includes/class-settings.php:140
+msgid "Only secure keys are accepted. This key's permission scope is \"%s\", so it is refused. Enter the key of a dedicated IAM user that can use only this bucket (the secure version in \"AWS setup\" below)."
+msgstr ""
+
+#: includes/class-settings.php:150
+msgid "What was written could not be read back."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-settings.php:158
+msgid "Cannot connect to S3: %s"
+msgstr ""
+
+#: includes/class-settings.php:162
+msgid "This key is administrator level (it can use the whole AWS account). It works as a simple key, but if the site is taken over and the key is read, the whole account is taken over (for example, someone could start other servers and run up costs). We recommend switching at least to a user with S3-only permissions (AmazonS3FullAccess), and preferably to a dedicated key for just this bucket (\"AWS setup\" below)."
+msgstr ""
+
+#: includes/class-settings.php:164
+msgid "This key can use all of S3 (simple). If the site is taken over and the key is read, other buckets can also be read or deleted. If your organization requires it, switch to a dedicated key that can use only this bucket (the secure version in \"AWS setup\" below)."
+msgstr ""
+
+#: includes/class-settings.php:176
+msgid "AWS says the access key ID does not exist (a typo, or a deleted key)."
+msgstr ""
+
+#: includes/class-settings.php:178
+msgid "AWS says the secret access key does not match."
+msgstr ""
+
+#: includes/class-settings.php:180
+msgid "The bucket was not found. Check the bucket name."
+msgstr ""
+
+#: includes/class-settings.php:183
+msgid "The region seems to be wrong. Check the bucket's region."
+msgstr ""
+
+#: includes/class-settings.php:185
+msgid "Access denied. Attach the policy from \"AWS setup\" below to the IAM user."
+msgstr ""
+
+#. translators: %s: error message from S3
+#: includes/class-settings.php:188
+msgid "S3 error: %s"
+msgstr ""
